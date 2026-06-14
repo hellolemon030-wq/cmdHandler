@@ -1,0 +1,14 @@
+{
+    "name": "zjk/cmd-handler",
+    "autoload": {
+        "psr-4": {
+            "Zjk\\CmdHandler\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zjk"
+        }
+    ],
+    "require": {}
+}
